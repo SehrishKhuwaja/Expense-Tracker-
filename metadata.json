@@ -1,0 +1,6 @@
+{
+  "name": "Prism Expense Tracker",
+  "description": "A minimal, 3D-enhanced expense tracker with smooth animations and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
